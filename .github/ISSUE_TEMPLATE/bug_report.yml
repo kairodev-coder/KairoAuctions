@@ -1,0 +1,42 @@
+name: Bug Report
+description: Report a reproducible KairoAuctions bug.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: KairoAuctions version
+    validations:
+      required: true
+  - type: input
+    id: server
+    attributes:
+      label: Server software and version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact commands, clicks, and configuration needed to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove secrets, database passwords, tokens, and webhook URLs.
+      render: text

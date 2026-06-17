@@ -1,0 +1,43 @@
+name: KairoAuctions
+version: ${version}
+main: dev.kairo.kairoauctions.KairoAuctionsPlugin
+api-version: "1.21"
+author: Kairo
+website: https://github.com/kairodev-coder/KairoAuctions
+softdepend:
+  - Vault
+commands:
+  auctionhouse:
+    description: Open and manage the auction house.
+    usage: /auctionhouse help
+    aliases: [auction, ah]
+    permission: kairoauctions.use
+  kairoauctions:
+    description: Administrative KairoAuctions command.
+    usage: /kairoauctions help
+    permission: kairoauctions.admin
+permissions:
+  kairoauctions.use:
+    default: true
+  kairoauctions.browse:
+    default: true
+  kairoauctions.sell:
+    default: true
+  kairoauctions.bid:
+    default: true
+  kairoauctions.offer:
+    default: true
+  kairoauctions.buyorder:
+    default: true
+  kairoauctions.mailbox:
+    default: true
+  kairoauctions.watchlist:
+    default: true
+  kairoauctions.admin:
+    default: op
+  kairoauctions.admin.reload:
+    default: op
+  kairoauctions.admin.inspect:
+    default: op
+  kairoauctions.admin.migrate:
+    default: op

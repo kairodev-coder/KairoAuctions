@@ -1,0 +1,26 @@
+type: "sqlite"
+sqlite:
+  file: "auctions.db"
+mysql:
+  host: "localhost"
+  port: 3306
+  database: "kairoauctions"
+  username: "kairoauctions"
+  password: ""
+  use-ssl: false
+pool:
+  maximum-pool-size: 10
+  minimum-idle: 2
+  connection-timeout-ms: 10000
+  idle-timeout-ms: 600000
+  max-lifetime-ms: 1800000
+migrations:
+  run-on-startup: true
+redis:
+  enabled: false
+  host: "localhost"
+  port: 6379
+  password: ""
+  channel: "kairoauctions"
+  reconnect-min-delay-ms: 1000
+  reconnect-max-delay-ms: 30000

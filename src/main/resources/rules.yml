@@ -1,0 +1,15 @@
+items:
+  allow-containers: false
+  allow-shulker-boxes: false
+  max-book-pages: 100
+  max-lore-lines: 50
+  max-display-name-length: 96
+  max-lore-line-length: 160
+  blocked-materials: ["BEDROCK", "COMMAND_BLOCK", "CHAIN_COMMAND_BLOCK", "REPEATING_COMMAND_BLOCK", "STRUCTURE_BLOCK", "BARRIER"]
+transactions:
+  duplicate-request-window-ms: 750
+  delivery-retry-limit: 8
+  recovery-retry-limit: 5
+blacklist:
+  enabled: true
+  suspicious-price-multiplier: 100.0

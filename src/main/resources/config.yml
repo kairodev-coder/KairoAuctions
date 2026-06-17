@@ -1,0 +1,66 @@
+general:
+  server-id: "default"
+  default-currency: "vault"
+  locale: "en_US"
+  debug: false
+  scheduler-mode: "paper"
+limits:
+  default-listing-limit: 30
+  default-buy-order-limit: 10
+  max-active-bids: 50
+  max-price: 1000000000.00
+  min-price: 0.01
+  max-decimal-places: 2
+  max-item-serialized-bytes: 262144
+durations:
+  default-listing: "7d"
+  minimum-listing: "5m"
+  maximum-listing: "30d"
+  default-offer: "24h"
+fees:
+  listing-flat: 0.0
+  listing-percent: 0.0
+  sale-percent: 2.5
+taxes:
+  sale-percent: 0.0
+partial-purchase:
+  enabled: true
+  min-quantity: 1
+  quantity-step: 1
+bidding:
+  enabled: true
+  min-fixed-increment: 1.0
+  min-percent-increment: 0.0
+  reserve-price-enabled: true
+proxy-bidding:
+  enabled: true
+  equal-maximum-earlier-bid-wins: true
+anti-sniping:
+  enabled: true
+  trigger-before-end: "2m"
+  extension: "2m"
+  max-extensions: 5
+offers:
+  enabled: true
+  escrow-required: false
+buy-orders:
+  enabled: true
+  escrow-required: true
+mailbox:
+  retention-after-claim: "30d"
+  notify-on-join: true
+market-history:
+  retention: "90d"
+seller-profiles:
+  enabled: true
+moderation:
+  prevent-own-purchase: true
+  prevent-own-bid: true
+retention:
+  expired-listings: "30d"
+  audit-log: "180d"
+performance:
+  gui-refresh-ticks: 40
+  search-cache-seconds: 15
+  recovery-batch-size: 50
+  expiration-batch-size: 100

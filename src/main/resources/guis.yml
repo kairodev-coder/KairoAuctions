@@ -1,0 +1,38 @@
+menus:
+  marketplace:
+    title: "<gold>Auctions</gold>"
+    size: 54
+    listing-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]
+    items:
+      categories:
+        material: "COMPASS"
+        display-name: "<yellow>Categories"
+        slot: 45
+        left-click-actions: ["OPEN_MENU:categories"]
+      previous:
+        material: "ARROW"
+        display-name: "<yellow>Previous Page"
+        slot: 48
+        left-click-actions: ["PREVIOUS_PAGE"]
+      refresh:
+        material: "SUNFLOWER"
+        display-name: "<yellow>Refresh"
+        slot: 49
+        left-click-actions: ["REFRESH"]
+      next:
+        material: "ARROW"
+        display-name: "<yellow>Next Page"
+        slot: 50
+        left-click-actions: ["NEXT_PAGE"]
+      mailbox:
+        material: "CHEST"
+        display-name: "<yellow>Mailbox"
+        slot: 53
+        left-click-actions: ["OPEN_MENU:mailbox"]
+  categories:
+    title: "<gold>Categories</gold>"
+    size: 54
+  mailbox:
+    title: "<gold>Mailbox</gold>"
+    size: 54
+    entry-slots: [10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34]

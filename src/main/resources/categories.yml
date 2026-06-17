@@ -1,0 +1,96 @@
+categories:
+  blocks:
+    enabled: true
+    display-name: "Blocks"
+    material: "GRASS_BLOCK"
+    slot: 10
+    priority: 100
+    included-tags: ["MINEABLE_PICKAXE", "MINEABLE_SHOVEL"]
+  tools:
+    enabled: true
+    display-name: "Tools"
+    material: "DIAMOND_PICKAXE"
+    slot: 11
+    priority: 90
+    included-tags: ["TOOLS"]
+  weapons:
+    enabled: true
+    display-name: "Weapons"
+    material: "DIAMOND_SWORD"
+    slot: 12
+    priority: 90
+    included-materials: ["WOODEN_SWORD", "STONE_SWORD", "IRON_SWORD", "GOLDEN_SWORD", "DIAMOND_SWORD", "NETHERITE_SWORD", "BOW", "CROSSBOW", "TRIDENT"]
+  armor:
+    enabled: true
+    display-name: "Armor"
+    material: "DIAMOND_CHESTPLATE"
+    slot: 13
+    priority: 90
+    included-materials: ["LEATHER_HELMET", "LEATHER_CHESTPLATE", "LEATHER_LEGGINGS", "LEATHER_BOOTS", "IRON_HELMET", "IRON_CHESTPLATE", "IRON_LEGGINGS", "IRON_BOOTS", "DIAMOND_HELMET", "DIAMOND_CHESTPLATE", "DIAMOND_LEGGINGS", "DIAMOND_BOOTS", "NETHERITE_HELMET", "NETHERITE_CHESTPLATE", "NETHERITE_LEGGINGS", "NETHERITE_BOOTS"]
+  food:
+    enabled: true
+    display-name: "Food"
+    material: "COOKED_BEEF"
+    slot: 14
+    priority: 80
+  potions:
+    enabled: true
+    display-name: "Potions"
+    material: "POTION"
+    slot: 15
+    priority: 80
+  enchanted_books:
+    enabled: true
+    display-name: "Enchanted Books"
+    material: "ENCHANTED_BOOK"
+    slot: 16
+    priority: 95
+    included-materials: ["ENCHANTED_BOOK"]
+  resources:
+    enabled: true
+    display-name: "Resources"
+    material: "DIAMOND"
+    slot: 19
+    priority: 70
+  farming:
+    enabled: true
+    display-name: "Farming"
+    material: "WHEAT"
+    slot: 20
+    priority: 70
+  redstone:
+    enabled: true
+    display-name: "Redstone"
+    material: "REDSTONE"
+    slot: 21
+    priority: 70
+  building:
+    enabled: true
+    display-name: "Building"
+    material: "BRICKS"
+    slot: 22
+    priority: 70
+  mob_drops:
+    enabled: true
+    display-name: "Mob Drops"
+    material: "ROTTEN_FLESH"
+    slot: 23
+    priority: 70
+  spawn_eggs:
+    enabled: true
+    display-name: "Spawn Eggs"
+    material: "CREEPER_SPAWN_EGG"
+    slot: 24
+    priority: 85
+  custom_items:
+    enabled: true
+    display-name: "Custom Items"
+    material: "NETHER_STAR"
+    slot: 25
+    priority: 110
+  miscellaneous:
+    enabled: true
+    display-name: "Miscellaneous"
+    material: "CHEST"
+    slot: 31
+    priority: 1
